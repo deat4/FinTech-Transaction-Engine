@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fintech.account.mapper.TransactionLogMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.fintech.account.entity.TransactionLog">
+        <id column="id" property="id" />
+        <result column="tx_id" property="txId" />
+        <result column="sub_tx_id" property="subTxId" />
+        <result column="account_no" property="accountNo" />
+        <result column="opposite_account_no" property="oppositeAccountNo" />
+        <result column="tx_type" property="txType" />
+        <result column="biz_order_no" property="bizOrderNo" />
+        <result column="amount" property="amount" />
+        <result column="direction" property="direction" />
+        <result column="balance_after" property="balanceAfter" />
+        <result column="tx_time" property="txTime" />
+        <result column="remark" property="remark" />
+        <result column="create_time" property="createTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, tx_id, sub_tx_id, account_no, opposite_account_no, tx_type, biz_order_no, amount, direction, balance_after, tx_time, remark, create_time
+    </sql>
+
+</mapper>

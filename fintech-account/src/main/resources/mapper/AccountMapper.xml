@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fintech.account.mapper.AccountMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.fintech.account.entity.Account">
+        <id column="id" property="id" />
+        <result column="account_no" property="accountNo" />
+        <result column="user_id" property="userId" />
+        <result column="balance" property="balance" />
+        <result column="freeze_amount_trade" property="freezeAmountTrade" />
+        <result column="freeze_amount_risk" property="freezeAmountRisk" />
+        <result column="freeze_amount_judicial" property="freezeAmountJudicial" />
+        <result column="accounting_type" property="accountingType" />
+        <result column="account_type" property="accountType" />
+        <result column="status" property="status" />
+        <result column="currency" property="currency" />
+        <result column="version" property="version" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, account_no, user_id, balance, freeze_amount_trade, freeze_amount_risk, freeze_amount_judicial, accounting_type, account_type, status, currency, version, create_time, update_time
+    </sql>
+
+</mapper>

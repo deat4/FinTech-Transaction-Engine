@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fintech.account.mapper.PaymentChannelMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.fintech.account.entity.PaymentChannel">
+        <id column="id" property="id" />
+        <result column="channel_code" property="channelCode" />
+        <result column="channel_name" property="channelName" />
+        <result column="priority" property="priority" />
+        <result column="weight" property="weight" />
+        <result column="status" property="status" />
+        <result column="min_amount" property="minAmount" />
+        <result column="max_amount" property="maxAmount" />
+        <result column="daily_limit" property="dailyLimit" />
+        <result column="fee_rate" property="feeRate" />
+        <result column="min_fee" property="minFee" />
+        <result column="config_json" property="configJson" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, channel_code, channel_name, priority, weight, status, min_amount, max_amount, daily_limit, fee_rate, min_fee, config_json, create_time, update_time
+    </sql>
+
+</mapper>

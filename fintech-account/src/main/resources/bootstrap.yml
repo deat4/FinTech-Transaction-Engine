@@ -1,0 +1,21 @@
+server:
+  port: 9001
+
+spring:
+  application:
+    name: fintech-account-service
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      # Nacos 服务器地址 (Docker 或本地均默认为 8848)
+      server-addr: 127.0.0.1:8848
+      discovery:
+        namespace: public
+        group: DEFAULT_GROUP
+      config:
+        namespace: public
+        group: DEFAULT_GROUP
+        file-extension: yaml
+        # 开启配置刷新
+        refresh-enabled: true

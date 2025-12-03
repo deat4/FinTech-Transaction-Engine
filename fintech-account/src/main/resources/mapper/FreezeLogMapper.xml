@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fintech.account.mapper.FreezeLogMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.fintech.account.entity.FreezeLog">
+        <id column="id" property="id" />
+        <result column="freeze_no" property="freezeNo" />
+        <result column="account_no" property="accountNo" />
+        <result column="amount" property="amount" />
+        <result column="freeze_type" property="freezeType" />
+        <result column="status" property="status" />
+        <result column="related_biz_no" property="relatedBizNo" />
+        <result column="version" property="version" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, freeze_no, account_no, amount, freeze_type, status, related_biz_no, version, create_time, update_time
+    </sql>
+
+</mapper>

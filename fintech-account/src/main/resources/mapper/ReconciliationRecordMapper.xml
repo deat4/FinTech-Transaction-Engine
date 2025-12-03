@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fintech.account.mapper.ReconciliationRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.fintech.account.entity.ReconciliationRecord">
+        <id column="id" property="id" />
+        <result column="recon_date" property="reconDate" />
+        <result column="account_no" property="accountNo" />
+        <result column="balance_system" property="balanceSystem" />
+        <result column="balance_ledger" property="balanceLedger" />
+        <result column="balance_channel" property="balanceChannel" />
+        <result column="diff_amount" property="diffAmount" />
+        <result column="status" property="status" />
+        <result column="remark" property="remark" />
+        <result column="operator" property="operator" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, recon_date, account_no, balance_system, balance_ledger, balance_channel, diff_amount, status, remark, operator, create_time, update_time
+    </sql>
+
+</mapper>
