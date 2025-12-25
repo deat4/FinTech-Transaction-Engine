@@ -15,6 +15,7 @@
     <modules>
         <module>fintech-common</module>
         <module>fintech-account</module>
+        <module>fintech-payment</module>
     </modules>
 
     <properties>
